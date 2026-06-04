@@ -1,5 +1,6 @@
 import { Bricolage_Grotesque } from "next/font/google";
 import { Toaster } from "react-hot-toast";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const bricolage = Bricolage_Grotesque({ subsets: ["latin"] });
@@ -18,6 +19,7 @@ export default function RootLayout({ children }) {
           <Toaster />
         </div>
         {children}
+        <Analytics />
       </body>
     </html>
   );
