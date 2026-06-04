@@ -12,6 +12,7 @@
     "@auth/mongodb-adapter": "^3.4.1",
     "autoprefixer": "^10.5.0",
     "axios": "^1.7.2",
+    "canvas-confetti": "^1.9.4",
     "mongodb": "^6.7.0",
     "mongoose": "^8.4.4",
     "next": "14.2.35",
